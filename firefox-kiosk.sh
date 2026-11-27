@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# open-site.sh: show fullscreen website in Firefox based browsers without --kiosk.
+# firefox-kiosk.sh: show fullscreen website in Firefox based browsers without --kiosk.
 #
 #   F11     leave / re-enter fullscreen
 #   Ctrl+Q  quit this window's browser
